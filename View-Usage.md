@@ -1,3 +1,5 @@
 # See Usage to understand how the app is used
 
-Use Angulartics2: https://github.com/angulartics/angulartics2
+* Capture User Analytics
+* Use Angulartics2: https://github.com/angulartics/angulartics2
+* Allows configuration of which Analytics provider (Google Analytics, etc)
