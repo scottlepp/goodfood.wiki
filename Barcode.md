@@ -10,4 +10,4 @@ Scanning is supported running as a progressive web app (no installation required
 Scanning is supported running as a hybrid app (using cordova plugin)
 * installed on the device
 * consistent results
-* better support for ios and older devices
+* better support and user experience for ios and older devices
