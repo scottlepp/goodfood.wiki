@@ -2,7 +2,7 @@
 
 ## PWA
 Scanning is supported running as a progressive web app (no installation required)
-* can add to home screen on device
+* can open app from link (one time) and add to home screen on device
 * may have limitations to ios and older device support
   * uses https://developer.mozilla.org/en-US/docs/Web/API/Navigator/mediaDevices
   * currently not supported on Safari
