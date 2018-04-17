@@ -1,3 +1,4 @@
 # Recent Items
 
-Uses Ionic Storage: https://ionicframework.com/docs/storage/
+Uses Ionic Storage to store/read item scanned: 
+* https://ionicframework.com/docs/storage/
